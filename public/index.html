@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DSU CSE Department Portal</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+
+  <section id="loginScreen" class="login-screen" hidden>
+    <form id="loginForm" class="login-card" autocomplete="on">
+      <h1>DSU CSE Department Portal</h1>
+      <p class="muted">Sign in with your authorized university account.</p>
+      <label for="loginEmail">University email</label>
+      <input id="loginEmail" name="email" type="email" autocomplete="username" required>
+      <label for="loginPassword">Password</label>
+      <input id="loginPassword" name="password" type="password" autocomplete="current-password" required>
+      <p id="loginError" class="form-error" role="alert"></p>
+      <button class="btn primary" type="submit">Sign in</button>
+    </form>
+  </section>
+
+  <div id="appShell" hidden>
+    <header class="topbar">
+      <div class="brand">DSU CSE Department Portal</div>
+      <div class="who">
+        <span id="whoEmail"></span>
+        <span id="whoRole" class="badge badge-role"></span>
+        <button id="logoutBtn" class="btn small" type="button">Log out</button>
+      </div>
+    </header>
+    <nav id="nav" class="tabs" aria-label="Main sections"></nav>
+    <main id="view" tabindex="-1"></main>
+  </div>
+
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+
+  <dialog id="noteDialog">
+    <form method="dialog">
+      <h3 id="noteTitle">Confirm</h3>
+      <label for="noteText">Note for the submitter (optional)</label>
+      <textarea id="noteText" maxlength="500" rows="3"></textarea>
+      <div class="dialog-actions">
+        <button class="btn" value="cancel">Cancel</button>
+        <button id="noteOk" class="btn primary" value="ok">Confirm</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="lightbox" class="lightbox">
+    <img id="lightboxImg" alt="">
+    <p id="lightboxCaption" class="muted"></p>
+    <form method="dialog"><button class="btn">Close</button></form>
+  </dialog>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

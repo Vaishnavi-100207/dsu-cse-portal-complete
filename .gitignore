@@ -1,0 +1,9 @@
+node_modules/
+.env
+users.json
+users.json.tmp
+portal.db
+portal.db-shm
+portal.db-wal
+uploads/*
+!uploads/.gitkeep
