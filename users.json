@@ -1,0 +1,38 @@
+[
+  {
+    "email": "eng25cs0161@dsu.edu.in",
+    "role": "student",
+    "passwordHash": "$2a$12$j28bXgHFqn.F2dv6OOPf2enHZdZCuJIXQGwQ9R0JzmXGvwDe1MeYi",
+    "active": true
+  },
+  {
+    "email": "eng25cs0162@dsu.edu.in",
+    "role": "student",
+    "passwordHash": "$2a$12$gaWStcvA/AAFIsie7.shIuGl6sG1pzt/woOuk8Z9GX7HFG6idphtm",
+    "active": true
+  },
+  {
+    "email": "math_cse23@dsu.edu.in",
+    "role": "faculty",
+    "passwordHash": "$2a$12$QrFlonZbIL6YNWsIFxkNc.HBJlcCL2XYKdkUMyGepgV2x7rr.14Fe",
+    "active": true
+  },
+  {
+    "email": "deancse@dsu.edu.in",
+    "role": "admin",
+    "passwordHash": "$2a$12$HDrMYZq5INdWPiIrwPV3yuTm4dtRKtAvPAnVubenZ5U.BmRfuWE0C",
+    "active": true
+  },
+  {
+    "email": "fai_cse22@dsu.edu.in",
+    "role": "faculty",
+    "passwordHash": "$2a$12$F6YKdnJvSiyqAHWkdCAzneYxkLX3y7MIlT.oXrMM2wbSNaYOL8/Fe",
+    "active": true
+  },
+  {
+    "email": "eng25cs0199@dsu.edu.in",
+    "role": "student",
+    "passwordHash": "$2a$12$RXDZks2FfTXMKOzAT0qPPu.TvSe/U.9YM56mEbW8NkrWM0eC1XXiS",
+    "active": true
+  }
+]
